@@ -81,9 +81,11 @@ p { margin: 0 0 1em; }
   transition: background .5s var(--ease), color .5s var(--ease), transform .6s var(--ease);
 }
 .btn__icon svg { width: 1em; height: 1em; stroke-width: 2; }
-.btn:hover, .btn.is-touch { color: var(--fg-hover); border-color: var(--fill); transform: translateY(-2px); box-shadow: 0 16px 30px -16px rgba(8,49,72,.5); }
-.btn:hover::before, .btn.is-touch::before { clip-path: circle(150% at var(--mx, 50%) var(--my, 50%)); }
-.btn:hover .btn__icon, .btn.is-touch .btn__icon { background: var(--icon-bg-h); color: var(--icon-fg-h); transform: rotate(-45deg); }
+/* Hover dos botões: só sobem um pouco e a seta gira. As cores NÃO mudam. */
+.btn::before { display: none; }
+.btn:hover, .btn.is-touch { transform: translateY(-2px); box-shadow: 0 16px 30px -16px rgba(8,49,72,.45); }
+
+.btn:hover .btn__icon, .btn.is-touch .btn__icon { transform: rotate(-45deg); }
 .btn:active { transform: translateY(0) scale(.97); }
 
 .btn--primary { background: var(--wine); --fg: var(--ice); --fill: var(--navy); }
@@ -535,3 +537,6 @@ a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !im
 /* Formação: agora são 3 itens */
 .stats__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 640px) { .stats__grid { grid-template-columns: 1fr; } }
+
+/* texto dos botões sempre na cor do próprio botão (não herda cor de link no hover) */
+a.btn, a.btn:visited, a.btn:hover, a.btn:active, .btn.is-touch { color: var(--fg); }
