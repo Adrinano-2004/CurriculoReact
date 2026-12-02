@@ -522,3 +522,16 @@ body { position: relative; touch-action: pan-y pinch-zoom; }
 }
 
 .about { overflow: hidden; overflow: clip; }
+
+/* Links com uma cor só: não mudam ao passar o mouse, ao tocar nem depois de visitados */
+a, a:visited, a:hover, a:active { color: inherit; }
+.nav__link:hover, .nav__link.is-active { color: var(--ink); }
+.footer__links a:hover { color: inherit; }
+.drawer__nav a:hover, .drawer__nav a:active { color: var(--navy); }
+.gmb__stars:hover { color: var(--navy); }
+.link-arrow, .link-arrow:hover { color: var(--wine); }
+a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; }
+
+/* Formação: agora são 3 itens */
+.stats__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 640px) { .stats__grid { grid-template-columns: 1fr; } }
