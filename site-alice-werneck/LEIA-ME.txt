@@ -1,0 +1,41 @@
+SITE DA DRA. ALICE WERNECK - COMO EDITAR
+========================================
+
+O site é simples: não tem banco de dados nem painel. Tudo está nestes arquivos:
+
+  index.html ........ todos os TEXTOS do site
+  css/style.css ..... cores, tamanhos e espaçamentos
+  js/main.js ........ animações e o número do WhatsApp
+  assets/ ........... fotos e logo
+
+Para editar pela Hostinger: hPanel > Sites > Gerenciador de Arquivos > public_html.
+Clique com o botão direito no arquivo > Editar. Depois de salvar, recarregue o site.
+DICA: antes de editar, baixe uma cópia do arquivo (botão direito > Baixar) para ter backup.
+
+
+1) TROCAR UM TEXTO
+   Abra index.html, use Ctrl+F para achar o trecho e troque só o texto.
+   Não apague os sinais < > nem o que estiver entre aspas.
+   "&nbsp;" é só um espaço que impede a última palavra de ficar sozinha na linha.
+
+2) TROCAR O WHATSAPP
+   Abra js/main.js. Na linha 6:
+     const WHATSAPP_NUMBER = "5532998217781";
+   Troque pelo número novo: 55 + DDD + número, só dígitos.
+   O número também aparece escrito no rodapé do index.html (procure "99821").
+
+3) TROCAR UMA FOTO
+   O mais fácil: envie a foto nova para a pasta assets com o MESMO NOME da antiga
+   (substituindo). Use foto vertical, de preferência .webp ou .jpg com até ~300 KB.
+   Fotos:
+     alice-retrato-hero.webp ...... topo do site
+     alice-retrato-oficial.webp ... "Quem é a Dra. Alice"
+     alice-branco-sentada.webp .... "Seu filho ronca..."
+     alice-cirurgia.webp, alice-teste-alergia.webp, alice-otoscopio.webp ... 3 cards principais
+     as demais ........................................................... lista de atendimentos
+
+4) ENDEREÇO, HORÁRIO, CONVÊNIOS, CRM
+   Todos no index.html. Procure com Ctrl+F (ex.: "Morais e Castro", "08:00", "Unimed", "109116").
+
+5) SE ALGO QUEBRAR
+   Envie de volta o arquivo de backup que você baixou antes de editar.
